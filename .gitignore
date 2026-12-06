@@ -1,0 +1,36 @@
+# Maven / Spring Boot / Eclipse
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.apt_generated
+.classpath
+.project
+.settings/
+*.jar
+*.war
+*.ear
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+out-tsc/
+
+# IDE & OS
+.vscode/
+.metadata/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Environment & Secrets
+.env
+*.local
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
